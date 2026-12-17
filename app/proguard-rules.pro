@@ -1,0 +1,2 @@
+-dontwarn android.support.**
+-keep class com.nexus.taskmanager.** { *; }

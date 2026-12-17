@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">إدارة المهام</string>
+    <string name="add_task_hint">أدخل عنوان المهمة الجديدة...</string>
+    <string name="add_task_button">إضافة مهمة</string>
+    <string name="empty_tasks">لا توجد مهام حالية. أضف مهمة جديدة للبدء!</string>
+    <string name="delete_task">حذف</string>
+</resources>
